@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.8",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "uno-minda",
+    "libraryId": "d5b8fc04-5534-4e90-ba6c-3608d14478db",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "UnoMinda",
+    "solutionShortDescription": "UnoMinda description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "uno-minda-web-part-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/unoMindaWebPart/UnoMindaWebPartWebPart.js",
+          "manifest": "./src/webparts/unoMindaWebPart/UnoMindaWebPartWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "UnoMindaWebPartWebPartStrings": "lib/webparts/unoMindaWebPart/loc/{locale}.js"
+  }
+}

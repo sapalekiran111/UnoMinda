@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "uno-minda-client-side-solution",
+    "id": "d5b8fc04-5534-4e90-ba6c-3608d14478db",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "UnoMinda description"
+      },
+      "longDescription": {
+        "default": "UnoMinda description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "uno-minda Feature",
+        "description": "The feature that activates elements of the uno-minda solution.",
+        "id": "2d09cc3f-a83d-4daf-91a1-8d389c7e7187",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/uno-minda.sppkg"
+  }
+}
